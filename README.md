@@ -1,4 +1,4 @@
-# c-cpp-projects
+# Projects
 
 A collection of small projects and practice programs written in **C** and **C++** while learning programming and systems concepts.
 
