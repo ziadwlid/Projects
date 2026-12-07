@@ -1,6 +1,6 @@
 # Projects
 
-A collection of small projects and practice programs written in **C** and **C++** while learning programming and systems concepts.
+A collection of small projects and practice programs written in **C** , **C++** and **JS**  while learning programming and systems concepts.
 
 ## Structure
 
